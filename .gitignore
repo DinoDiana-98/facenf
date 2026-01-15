@@ -1,0 +1,12 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Carpetas que NO quieres subir
+_pgexport/
+_pginfo/
+node_modules/
+vendor/
+
+# Config privados
+.env
